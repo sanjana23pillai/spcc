@@ -1,0 +1,7 @@
+int count=10
+if count>5
+count=count+1
+flex lexer.l
+gcc lex.yy.c -o lexer -ll
+gcc lex.yy.c -o lexer -lfl
+./lexer < input.txt
